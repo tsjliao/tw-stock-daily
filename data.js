@@ -1,5 +1,5 @@
 window.TW_STOCK_DATA = {
-  "updated_at": "2026-12-09 19:31:01 (UTC+8)",
+  "updated_at": "2026-12-10 06:33:15 (UTC+8)",
   "latest": {
     "date": "2026-12-09",
     "taiex": {
@@ -18,38 +18,38 @@ window.TW_STOCK_DATA = {
       "tx": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38676,
-        "change": 52,
-        "change_pct": 0.13
+        "close": 39695,
+        "change": 1071,
+        "change_pct": 2.77
       },
       "mtx": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38674,
-        "change": 50,
-        "change_pct": 0.13
+        "close": 39704,
+        "change": 1080,
+        "change_pct": 2.8
       },
       "tmf": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38672,
-        "change": 48,
-        "change_pct": 0.12
+        "close": 39685,
+        "change": 1061,
+        "change_pct": 2.75
       }
     },
     "institutional": {
       "date": "2026-12-09",
       "foreign": -357.31,
-      "trust": 19.92,
+      "trust": 21.49,
       "dealer": -17.56,
-      "total": -354.94
+      "total": -353.37
     },
     "margin": {
-      "date": "2026-12-08",
-      "margin_balance": 4290.95,
-      "margin_change": 14.54,
-      "short_balance": 187338,
-      "short_change": -13839
+      "date": "2026-12-09",
+      "margin_balance": 4292.0,
+      "margin_change": 1.05,
+      "short_balance": 187298,
+      "short_change": -40
     },
     "futures": {
       "date": "2026-12-08",
@@ -83,59 +83,59 @@ window.TW_STOCK_DATA = {
     "global": {
       "nasdaq": {
         "symbol": "^IXIC",
-        "date": "2026-12-08",
-        "close": 24026.11,
-        "change": 200.07,
-        "change_pct": 0.84
+        "date": "2026-12-09",
+        "close": 24063.38,
+        "change": 37.27,
+        "change_pct": 0.16
       },
       "dji": {
         "symbol": "^DJI",
-        "date": "2026-12-08",
-        "close": 50738.8,
-        "change": 318.19,
-        "change_pct": 0.63
+        "date": "2026-12-09",
+        "close": 50735.17,
+        "change": -3.63,
+        "change_pct": -0.01
       },
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-09",
-        "close": 33.028,
-        "change": 0.063,
-        "change_pct": 0.19
+        "close": 32.998,
+        "change": 0.033,
+        "change_pct": 0.1
       },
       "tsm": {
         "symbol": "TSM",
-        "date": "2026-12-08",
-        "close": 337.64,
-        "change": -3.16,
-        "change_pct": -0.93
+        "date": "2026-12-09",
+        "close": 341.43,
+        "change": 3.79,
+        "change_pct": 1.12
       },
       "sp500": {
         "symbol": "^GSPC",
-        "date": "2026-12-08",
-        "close": 7257.08,
-        "change": 34.54,
-        "change_pct": 0.48
+        "date": "2026-12-09",
+        "close": 7258.07,
+        "change": 0.99,
+        "change_pct": 0.01
       },
       "sox": {
         "symbol": "^SOX",
-        "date": "2026-12-08",
-        "close": 8933.82,
-        "change": -58.03,
-        "change_pct": -0.65
+        "date": "2026-12-09",
+        "close": 9228.14,
+        "change": 294.32,
+        "change_pct": 3.29
       },
       "hnhpf": {
         "symbol": "HNHPF",
-        "date": "2026-12-08",
-        "close": 13.01,
-        "change": 0.28,
-        "change_pct": 2.2
+        "date": "2026-12-09",
+        "close": 13.2,
+        "change": 0.19,
+        "change_pct": 1.46
       },
       "asx": {
         "symbol": "ASX",
-        "date": "2026-12-08",
-        "close": 32.07,
-        "change": -0.09,
-        "change_pct": -0.28
+        "date": "2026-12-09",
+        "close": 32.98,
+        "change": 0.91,
+        "change_pct": 2.84
       }
     }
   },
@@ -158,38 +158,38 @@ window.TW_STOCK_DATA = {
         "tx": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38676,
-          "change": 52,
-          "change_pct": 0.13
+          "close": 39695,
+          "change": 1071,
+          "change_pct": 2.77
         },
         "mtx": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38674,
-          "change": 50,
-          "change_pct": 0.13
+          "close": 39704,
+          "change": 1080,
+          "change_pct": 2.8
         },
         "tmf": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38672,
-          "change": 48,
-          "change_pct": 0.12
+          "close": 39685,
+          "change": 1061,
+          "change_pct": 2.75
         }
       },
       "institutional": {
         "date": "2026-12-09",
         "foreign": -357.31,
-        "trust": 19.92,
+        "trust": 21.49,
         "dealer": -17.56,
-        "total": -354.94
+        "total": -353.37
       },
       "margin": {
-        "date": "2026-12-08",
-        "margin_balance": 4290.95,
-        "margin_change": 14.54,
-        "short_balance": 187338,
-        "short_change": -13839
+        "date": "2026-12-09",
+        "margin_balance": 4292.0,
+        "margin_change": 1.05,
+        "short_balance": 187298,
+        "short_change": -40
       },
       "futures": {
         "date": "2026-12-08",
@@ -223,59 +223,59 @@ window.TW_STOCK_DATA = {
       "global": {
         "nasdaq": {
           "symbol": "^IXIC",
-          "date": "2026-12-08",
-          "close": 24026.11,
-          "change": 200.07,
-          "change_pct": 0.84
+          "date": "2026-12-09",
+          "close": 24063.38,
+          "change": 37.27,
+          "change_pct": 0.16
         },
         "dji": {
           "symbol": "^DJI",
-          "date": "2026-12-08",
-          "close": 50738.8,
-          "change": 318.19,
-          "change_pct": 0.63
+          "date": "2026-12-09",
+          "close": 50735.17,
+          "change": -3.63,
+          "change_pct": -0.01
         },
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-09",
-          "close": 33.028,
-          "change": 0.063,
-          "change_pct": 0.19
+          "close": 32.998,
+          "change": 0.033,
+          "change_pct": 0.1
         },
         "tsm": {
           "symbol": "TSM",
-          "date": "2026-12-08",
-          "close": 337.64,
-          "change": -3.16,
-          "change_pct": -0.93
+          "date": "2026-12-09",
+          "close": 341.43,
+          "change": 3.79,
+          "change_pct": 1.12
         },
         "sp500": {
           "symbol": "^GSPC",
-          "date": "2026-12-08",
-          "close": 7257.08,
-          "change": 34.54,
-          "change_pct": 0.48
+          "date": "2026-12-09",
+          "close": 7258.07,
+          "change": 0.99,
+          "change_pct": 0.01
         },
         "sox": {
           "symbol": "^SOX",
-          "date": "2026-12-08",
-          "close": 8933.82,
-          "change": -58.03,
-          "change_pct": -0.65
+          "date": "2026-12-09",
+          "close": 9228.14,
+          "change": 294.32,
+          "change_pct": 3.29
         },
         "hnhpf": {
           "symbol": "HNHPF",
-          "date": "2026-12-08",
-          "close": 13.01,
-          "change": 0.28,
-          "change_pct": 2.2
+          "date": "2026-12-09",
+          "close": 13.2,
+          "change": 0.19,
+          "change_pct": 1.46
         },
         "asx": {
           "symbol": "ASX",
-          "date": "2026-12-08",
-          "close": 32.07,
-          "change": -0.09,
-          "change_pct": -0.28
+          "date": "2026-12-09",
+          "close": 32.98,
+          "change": 0.91,
+          "change_pct": 2.84
         }
       }
     },
