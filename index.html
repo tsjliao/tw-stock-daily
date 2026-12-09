@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台股每日盤後速覽</title>
+  <title>台股與美股每日盤後速覽</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -12,9 +12,9 @@
       --border: rgba(148, 163, 184, 0.16);
       --text: #f8fafc;
       --muted: #94a3b8;
-      --up: #f87171;       /* 台股紅漲 */
+      --up: #f87171;       /* 紅漲 */
       --up-bg: rgba(248, 113, 113, 0.14);
-      --down: #4ade80;     /* 台股綠跌 */
+      --down: #4ade80;     /* 綠跌 */
       --down-bg: rgba(74, 222, 128, 0.14);
       --flat: #cbd5e1;
       --accent: #38bdf8;
@@ -36,7 +36,7 @@
     }
 
     .container {
-      max-width: 980px;
+      max-width: 1040px;
       margin: 0 auto;
     }
 
@@ -46,7 +46,7 @@
       justify-content: space-between;
       align-items: flex-end;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
@@ -80,19 +80,41 @@
       margin-bottom: 4px;
     }
 
-    .grid {
+    .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
-      margin-bottom: 24px;
+      margin-bottom: 16px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .grid-global {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
     }
 
     @media (max-width: 860px) {
-      .grid {
+      .grid-3, .grid-2 {
         grid-template-columns: 1fr;
+      }
+      .grid-global {
+        grid-template-columns: repeat(2, 1fr);
       }
       .meta {
         text-align: left;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .grid-global {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -130,7 +152,7 @@
     }
 
     .big-number {
-      font-size: 2.05rem;
+      font-size: 2rem;
       font-weight: 800;
       letter-spacing: -0.02em;
       font-variant-numeric: tabular-nums;
@@ -138,7 +160,7 @@
     }
 
     .unit {
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 500;
       color: var(--muted);
       margin-left: 4px;
@@ -148,7 +170,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       padding: 5px 11px;
       border-radius: 10px;
@@ -165,8 +187,8 @@
     .pill.flat { background: rgba(148, 163, 184, 0.15); }
 
     .rows {
-      margin-top: 16px;
-      padding-top: 14px;
+      margin-top: 14px;
+      padding-top: 12px;
       border-top: 1px solid var(--border);
       display: flex;
       flex-direction: column;
@@ -178,6 +200,7 @@
       justify-content: space-between;
       align-items: center;
       font-size: 0.92rem;
+      gap: 8px;
     }
 
     .row-label {
@@ -187,6 +210,13 @@
     .row-val {
       font-weight: 700;
       font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .sub-val {
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-left: 6px;
     }
 
     .hint {
@@ -203,12 +233,58 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 20px;
+      margin-bottom: 16px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
     }
 
     .section h2 {
       font-size: 1.05rem;
-      margin-bottom: 14px;
+    }
+
+    .mini-card {
+      background: rgba(15, 23, 42, 0.52);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .mini-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .mini-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .mini-sym {
+      font-size: 0.72rem;
+      color: var(--muted);
+      opacity: 0.8;
+    }
+
+    .mini-price {
+      font-size: 1.35rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 4px;
+    }
+
+    .mini-chg {
+      font-size: 0.85rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
     }
 
     .table-wrap {
@@ -220,7 +296,7 @@
       border-collapse: collapse;
       font-size: 0.9rem;
       font-variant-numeric: tabular-nums;
-      min-width: 580px;
+      min-width: 620px;
     }
 
     th, td {
@@ -244,7 +320,7 @@
     }
 
     footer {
-      margin-top: 24px;
+      margin-top: 20px;
       text-align: center;
       font-size: 0.8rem;
       color: var(--muted);
@@ -265,8 +341,8 @@
   <div class="container">
     <header>
       <div class="title-group">
-        <h1>台股每日盤後速覽</h1>
-        <p class="subtitle">加權指數・三大法人買賣超・外資台指期（大台）未平倉</p>
+        <h1>台股與美股每日盤後速覽</h1>
+        <p class="subtitle">加權／櫃買・三大法人・期貨大小微台・融資融券・美股四大指數與匯率</p>
       </div>
       <div class="meta">
         <div class="date-badge" id="data-date">載入中...</div>
@@ -276,8 +352,8 @@
 
     <div class="error-box" id="error-box"></div>
 
-    <section class="grid">
-      <!-- 卡片 1：加權指數 -->
+    <!-- 第一排：台股核心三卡片 -->
+    <section class="grid-3">
       <article class="card">
         <div>
           <div class="card-header">
@@ -287,12 +363,14 @@
           <div class="big-number" id="taiex-close">--</div>
           <div class="pill flat" id="taiex-change">--</div>
         </div>
-        <div class="hint">
-          資料來源：台灣證券交易所（TWSE）每日收盤行情
+        <div class="rows">
+          <div class="row-item">
+            <span class="row-label">櫃買指數（OTC）</span>
+            <span class="row-val" id="otc-val">--</span>
+          </div>
         </div>
       </article>
 
-      <!-- 卡片 2：三大法人買賣超 -->
       <article class="card">
         <div>
           <div class="card-header">
@@ -317,7 +395,6 @@
         </div>
       </article>
 
-      <!-- 卡片 3：外資台指期未平倉 -->
       <article class="card">
         <div>
           <div class="card-header">
@@ -341,8 +418,63 @@
       </article>
     </section>
 
+    <!-- 第二排：小台/微台 + 融資融券 -->
+    <section class="grid-2">
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="card-title">外資小台 / 微台期貨未平倉</span>
+            <span class="card-date" id="fut-extra-date">--</span>
+          </div>
+          <div class="rows" style="margin-top:0;padding-top:0;border-top:none;">
+            <div class="row-item">
+              <span class="row-label">小型臺指（MTX）</span>
+              <span class="row-val" id="mtx-val">--</span>
+            </div>
+            <div class="row-item">
+              <span class="row-label">微型臺指（TMF）</span>
+              <span class="row-val" id="tmf-val">--</span>
+            </div>
+          </div>
+        </div>
+        <div class="hint">顯示外資未平倉淨口數，括號內為單日增減口數</div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="card-title">大盤融資融券餘額</span>
+            <span class="card-date" id="margin-date">--</span>
+          </div>
+          <div class="rows" style="margin-top:0;padding-top:0;border-top:none;">
+            <div class="row-item">
+              <span class="row-label">融資餘額</span>
+              <span class="row-val" id="margin-val">--</span>
+            </div>
+            <div class="row-item">
+              <span class="row-label">融券餘額</span>
+              <span class="row-val" id="short-val">--</span>
+            </div>
+          </div>
+        </div>
+        <div class="hint">資料來源：台灣證券交易所（TWSE）信用交易統計</div>
+      </article>
+    </section>
+
+    <!-- 第三排：美股四大指數、台積電 ADR、美元兌台幣 -->
     <section class="section">
-      <h2>近期交易日紀錄</h2>
+      <div class="section-header">
+        <h2>美股四大指數・台灣權值 ADR・匯率・三大期貨夜盤</h2>
+        <span class="card-date" id="global-date">--</span>
+      </div>
+      <div class="grid-global" id="global-grid"></div>
+    </section>
+
+    <!-- 第四排：近期交易日紀錄 -->
+    <section class="section">
+      <div class="section-header">
+        <h2>近期交易日紀錄</h2>
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -352,8 +484,8 @@
               <th>漲跌</th>
               <th>外資現貨 (億)</th>
               <th>三大法人合計 (億)</th>
-              <th>外資期貨淨口數</th>
-              <th>期貨單日增減</th>
+              <th>外資大台淨口數</th>
+              <th>大台單日增減</th>
             </tr>
           </thead>
           <tbody id="history-body">
@@ -364,7 +496,7 @@
     </section>
 
     <footer>
-      每日盤後由 GitHub Actions 自動抓取 TWSE 與 TAIFEX 官方公開資料更新（僅供參考，非投資建議）
+      每日盤後由 GitHub Actions 自動抓取 TWSE、TAIFEX 與 Yahoo Finance 公開資料更新（僅供參考，非投資建議）
     </footer>
   </div>
 
@@ -388,6 +520,16 @@
     };
 
     const trendClass = (n) => (Number(n) > 0 ? "up" : Number(n) < 0 ? "down" : "flat");
+
+    function formatNightSessionRange(dateStr) {
+      if (!dateStr || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return "";
+      const d = new Date(`${dateStr}T00:00:00+08:00`);
+      const prev = new Date(d.getTime() - 24 * 60 * 60 * 1000);
+      const pad = (x) => String(x).padStart(2, "0");
+      const pStr = `${pad(prev.getMonth() + 1)}/${pad(prev.getDate())}`;
+      const dStr = `${pad(d.getMonth() + 1)}/${pad(d.getDate())}`;
+      return `${pStr} 15:00~${dStr} 05:00`;
+    }
 
     function describeFuturesChange(oiNet, oiChange) {
       const posLabel = oiNet < 0 ? `淨空單 ${fmtInt(Math.abs(oiNet))} 口` : `淨多單 ${fmtInt(oiNet)} 口`;
@@ -416,13 +558,14 @@
             throw fetchErr;
           }
         }
+
         const latest = data.latest;
         if (!latest || !latest.taiex) throw new Error("data.json 尚無有效資料");
 
         document.getElementById("data-date").textContent = `資料日期：${latest.date}`;
         document.getElementById("updated-at").textContent = `更新時間：${data.updated_at || "--"}`;
 
-        // 1. 加權指數
+        // 1. 加權指數 + 櫃買指數
         const t = latest.taiex;
         document.getElementById("taiex-date").textContent = t.date;
         const closeEl = document.getElementById("taiex-close");
@@ -433,6 +576,13 @@
         const arrow = t.change > 0 ? "▲" : t.change < 0 ? "▼" : "—";
         chgEl.textContent = `${arrow} ${fmtSigned(t.change, 2)} (${fmtSigned(t.change_pct, 2)}%)`;
         chgEl.className = `pill ${trendClass(t.change)}`;
+
+        if (latest.otc && latest.otc.close != null) {
+          const o = latest.otc;
+          document.getElementById("otc-val").innerHTML =
+            `<span class="${trendClass(o.change)}">${fmtNum(o.close, 2)}</span>` +
+            `<span class="sub-val ${trendClass(o.change)}">(${fmtSigned(o.change, 2)} / ${fmtSigned(o.change_pct, 2)}%)</span>`;
+        }
 
         // 2. 三大法人
         const inst = latest.institutional;
@@ -450,7 +600,7 @@
         setRowVal("inst-trust", inst.trust);
         setRowVal("inst-dealer", inst.dealer);
 
-        // 3. 外資台指期
+        // 3. 外資大台期貨
         const f = latest.futures;
         document.getElementById("fut-date").textContent = f.date;
         const oiNetEl = document.getElementById("fut-oi-net");
@@ -465,7 +615,92 @@
         document.getElementById("fut-oi-short").textContent = `${fmtInt(f.oi_short)} 口`;
         document.getElementById("fut-hint").textContent = describeFuturesChange(f.oi_net, f.oi_net_change);
 
-        // 4. 歷史表格
+        // 4. 小台 / 微台
+        const fe = latest.futures_extra || {};
+        document.getElementById("fut-extra-date").textContent = f.date;
+        const renderMiniFut = (id, item) => {
+          if (!item) return;
+          document.getElementById(id).innerHTML =
+            `<span class="${trendClass(item.oi_net)}">${fmtSignedInt(item.oi_net)} 口</span>` +
+            `<span class="sub-val ${trendClass(item.oi_net_change)}">(增減 ${fmtSignedInt(item.oi_net_change)})</span>`;
+        };
+        renderMiniFut("mtx-val", fe.mtx);
+        renderMiniFut("tmf-val", fe.tmf);
+
+        // 5. 融資融券
+        const m = latest.margin;
+        if (m && m.margin_balance != null) {
+          document.getElementById("margin-date").textContent = m.date || latest.date;
+          document.getElementById("margin-val").innerHTML =
+            `${fmtNum(m.margin_balance, 2)} 億` +
+            `<span class="sub-val ${trendClass(m.margin_change)}">(${fmtSigned(m.margin_change, 2)} 億)</span>`;
+          document.getElementById("short-val").innerHTML =
+            `${fmtInt(m.short_balance)} 張` +
+            `<span class="sub-val ${trendClass(m.short_change)}">(${fmtSignedInt(m.short_change)} 張)</span>`;
+        }
+
+        // 6. 美股四大指數 + 台積電/鴻海/日月光 ADR + 美元兌台幣 + 最新台指期夜盤
+        const g = latest.global || {};
+        const globalMeta = [
+          { key: "dji", name: "道瓊工業指數", sym: "DJI", digits: 2 },
+          { key: "sp500", name: "標普 500 指數", sym: "S&P 500", digits: 2 },
+          { key: "nasdaq", name: "那斯達克指數", sym: "NASDAQ", digits: 2 },
+          { key: "sox", name: "費城半導體指數", sym: "SOX", digits: 2 },
+          { key: "tsm", name: "台積電 ADR", sym: "TSM", digits: 2 },
+          { key: "hnhpf", name: "鴻海 ADR", sym: "HNHPF", digits: 2 },
+          { key: "asx", name: "日月光 ADR", sym: "ASX", digits: 2 },
+          { key: "usdtwd", name: "美元兌台幣", sym: "USD/TWD", digits: 3 },
+        ];
+        if (g.dji && g.dji.date) {
+          document.getElementById("global-date").textContent = `最新收盤：${g.dji.date}`;
+        }
+        const globalCards = globalMeta
+          .map((meta) => {
+            const item = g[meta.key];
+            if (!item) {
+              return `<div class="mini-card"><div class="mini-top"><span class="mini-name">${meta.name}</span><span class="mini-sym">${meta.sym}</span></div><div class="mini-price">--</div></div>`;
+            }
+            const cls = trendClass(item.change);
+            const ar = item.change > 0 ? "▲" : item.change < 0 ? "▼" : "—";
+            return `
+              <div class="mini-card">
+                <div class="mini-top">
+                  <span class="mini-name">${meta.name}</span>
+                  <span class="mini-sym">${meta.sym}</span>
+                </div>
+                <div class="mini-price ${cls}">${fmtNum(item.close, meta.digits)}</div>
+                <div class="mini-chg ${cls}">${ar} ${fmtSigned(item.change, meta.digits)} (${fmtSigned(item.change_pct, 2)}%)</div>
+              </div>
+            `;
+          });
+
+        // 下方顯示最新三大期貨夜盤（大台/小台/微台，清晨 05:00 收盤）
+        const nf = latest.night_futures || {};
+        const nightMeta = [
+          { key: "tx", name: "大台指期夜盤" },
+          { key: "mtx", name: "小台指期夜盤" },
+          { key: "tmf", name: "微台指期夜盤" },
+        ];
+        nightMeta.forEach((meta) => {
+          const n = nf[meta.key];
+          if (!n || n.close == null) return;
+          const cls = trendClass(n.change);
+          const ar = n.change > 0 ? "▲" : n.change < 0 ? "▼" : "—";
+          globalCards.push(`
+            <div class="mini-card">
+              <div class="mini-top">
+                <span class="mini-name">${meta.name}</span>
+                <span class="mini-sym">${n.session_range || n.date}</span>
+              </div>
+              <div class="mini-price ${cls}">${fmtInt(n.close)}</div>
+              <div class="mini-chg ${cls}">${ar} ${fmtSignedInt(n.change)} (${fmtSigned(n.change_pct, 2)}%)</div>
+            </div>
+          `);
+        });
+
+        document.getElementById("global-grid").innerHTML = globalCards.join("");
+
+        // 7. 歷史表格
         const tbody = document.getElementById("history-body");
         const rows = (data.history || []).map((item) => {
           const ti = item.taiex;
