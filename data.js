@@ -1,5 +1,5 @@
 window.TW_STOCK_DATA = {
-  "updated_at": "2026-12-09 18:18:59 (UTC+8)",
+  "updated_at": "2026-12-09 19:31:01 (UTC+8)",
   "latest": {
     "date": "2026-12-09",
     "taiex": {
@@ -18,23 +18,23 @@ window.TW_STOCK_DATA = {
       "tx": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38567,
-        "change": -57,
-        "change_pct": -0.15
+        "close": 38676,
+        "change": 52,
+        "change_pct": 0.13
       },
       "mtx": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38571,
-        "change": -53,
-        "change_pct": -0.14
+        "close": 38674,
+        "change": 50,
+        "change_pct": 0.13
       },
       "tmf": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38573,
-        "change": -51,
-        "change_pct": -0.13
+        "close": 38672,
+        "change": 48,
+        "change_pct": 0.12
       }
     },
     "institutional": {
@@ -98,9 +98,9 @@ window.TW_STOCK_DATA = {
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-09",
-        "close": 33.017,
-        "change": 0.052,
-        "change_pct": 0.16
+        "close": 33.028,
+        "change": 0.063,
+        "change_pct": 0.19
       },
       "tsm": {
         "symbol": "TSM",
@@ -158,23 +158,23 @@ window.TW_STOCK_DATA = {
         "tx": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38567,
-          "change": -57,
-          "change_pct": -0.15
+          "close": 38676,
+          "change": 52,
+          "change_pct": 0.13
         },
         "mtx": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38571,
-          "change": -53,
-          "change_pct": -0.14
+          "close": 38674,
+          "change": 50,
+          "change_pct": 0.13
         },
         "tmf": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38573,
-          "change": -51,
-          "change_pct": -0.13
+          "close": 38672,
+          "change": 48,
+          "change_pct": 0.12
         }
       },
       "institutional": {
@@ -238,9 +238,9 @@ window.TW_STOCK_DATA = {
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-09",
-          "close": 33.017,
-          "change": 0.052,
-          "change_pct": 0.16
+          "close": 33.028,
+          "change": 0.063,
+          "change_pct": 0.19
         },
         "tsm": {
           "symbol": "TSM",
