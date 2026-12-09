@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台股每日盤後速覽</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-soft: #263349;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --up: #f87171;       /* 台股紅漲 */
+      --up-bg: rgba(248, 113, 113, 0.14);
+      --down: #4ade80;     /* 台股綠跌 */
+      --down-bg: rgba(74, 222, 128, 0.14);
+      --flat: #cbd5e1;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 52%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .title-group h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+
+    .meta {
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .meta .date-badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .meta {
+        text-align: left;
+      }
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .card-date {
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: var(--surface-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .big-number {
+      font-size: 2.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 8px;
+    }
+
+    .unit {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 4px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 10px;
+      font-variant-numeric: tabular-nums;
+      width: fit-content;
+    }
+
+    .up { color: var(--up); }
+    .down { color: var(--down); }
+    .flat { color: var(--flat); }
+
+    .pill.up { background: var(--up-bg); }
+    .pill.down { background: var(--down-bg); }
+    .pill.flat { background: rgba(148, 163, 184, 0.15); }
+
+    .rows {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .row-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    .row-label {
+      color: var(--muted);
+    }
+
+    .row-val {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hint {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.55);
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    .section {
+      background: rgba(30, 41, 59, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .section h2 {
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      font-variant-numeric: tabular-nums;
+      min-width: 580px;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th:first-child, td:first-child {
+      text-align: left;
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .error-box {
+      background: rgba(248, 113, 113, 0.14);
+      border: 1px solid rgba(248, 113, 113, 0.4);
+      color: #fecaca;
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>台股每日盤後速覽</h1>
+        <p class="subtitle">加權指數・三大法人買賣超・外資台指期（大台）未平倉</p>
+      </div>
+      <div class="meta">
+        <div class="date-badge" id="data-date">載入中...</div>
+        <div id="updated-at">更新時間：--</div>
+      </div>
+    </header>
+
+    <div class="error-box" id="error-box"></div>
+
+    <section class="grid">
+      <!-- 卡片 1：加權指數 -->
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="card-title">台股加權指數</span>
+            <span class="card-date" id="taiex-date">--</span>
+          </div>
+          <div class="big-number" id="taiex-close">--</div>
+          <div class="pill flat" id="taiex-change">--</div>
+        </div>
+        <div class="hint">
+          資料來源：台灣證券交易所（TWSE）每日收盤行情
+        </div>
+      </article>
+
+      <!-- 卡片 2：三大法人買賣超 -->
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="card-title">三大法人買賣超</span>
+            <span class="card-date" id="inst-date">--</span>
+          </div>
+          <div class="big-number" id="inst-total">--<span class="unit">億</span></div>
+          <div class="rows">
+            <div class="row-item">
+              <span class="row-label">外資及陸資</span>
+              <span class="row-val" id="inst-foreign">--</span>
+            </div>
+            <div class="row-item">
+              <span class="row-label">投信</span>
+              <span class="row-val" id="inst-trust">--</span>
+            </div>
+            <div class="row-item">
+              <span class="row-label">自營商（含避險）</span>
+              <span class="row-val" id="inst-dealer">--</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 卡片 3：外資台指期未平倉 -->
+      <article class="card">
+        <div>
+          <div class="card-header">
+            <span class="card-title">外資台指期（大台 TX）</span>
+            <span class="card-date" id="fut-date">--</span>
+          </div>
+          <div class="big-number" id="fut-oi-net">--<span class="unit">口</span></div>
+          <div class="pill flat" id="fut-oi-change">--</div>
+          <div class="rows">
+            <div class="row-item">
+              <span class="row-label">未平倉多方</span>
+              <span class="row-val" id="fut-oi-long">--</span>
+            </div>
+            <div class="row-item">
+              <span class="row-label">未平倉空方</span>
+              <span class="row-val" id="fut-oi-short">--</span>
+            </div>
+          </div>
+        </div>
+        <div class="hint" id="fut-hint">--</div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>近期交易日紀錄</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>日期</th>
+              <th>加權指數</th>
+              <th>漲跌</th>
+              <th>外資現貨 (億)</th>
+              <th>三大法人合計 (億)</th>
+              <th>外資期貨淨口數</th>
+              <th>期貨單日增減</th>
+            </tr>
+          </thead>
+          <tbody id="history-body">
+            <tr><td colspan="7" style="text-align:center;color:var(--muted);">載入中...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      每日盤後由 GitHub Actions 自動抓取 TWSE 與 TAIFEX 官方公開資料更新（僅供參考，非投資建議）
+    </footer>
+  </div>
+
+  <script src="./data.js"></script>
+  <script>
+    const fmtNum = (n, digits = 2) =>
+      Number(n).toLocaleString("zh-TW", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+
+    const fmtInt = (n) => Number(n).toLocaleString("zh-TW");
+
+    const fmtSigned = (n, digits = 2) => {
+      const num = Number(n);
+      const sign = num > 0 ? "+" : "";
+      return sign + fmtNum(num, digits);
+    };
+
+    const fmtSignedInt = (n) => {
+      const num = Number(n);
+      const sign = num > 0 ? "+" : "";
+      return sign + fmtInt(num);
+    };
+
+    const trendClass = (n) => (Number(n) > 0 ? "up" : Number(n) < 0 ? "down" : "flat");
+
+    function describeFuturesChange(oiNet, oiChange) {
+      const posLabel = oiNet < 0 ? `淨空單 ${fmtInt(Math.abs(oiNet))} 口` : `淨多單 ${fmtInt(oiNet)} 口`;
+      let deltaText = "與前日持平";
+      if (oiNet < 0) {
+        if (oiChange > 0) deltaText = `空單減少 ${fmtInt(oiChange)} 口（偏多調整）`;
+        else if (oiChange < 0) deltaText = `空單增加 ${fmtInt(Math.abs(oiChange))} 口（偏空加碼）`;
+      } else {
+        if (oiChange > 0) deltaText = `多單增加 ${fmtInt(oiChange)} 口`;
+        else if (oiChange < 0) deltaText = `多單減少 ${fmtInt(Math.abs(oiChange))} 口`;
+      }
+      return `目前為${posLabel}，單日${deltaText}。`;
+    }
+
+    async function init() {
+      try {
+        let data;
+        try {
+          const res = await fetch(`./data.json?t=${Date.now()}`);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          data = await res.json();
+        } catch (fetchErr) {
+          if (window.TW_STOCK_DATA) {
+            data = window.TW_STOCK_DATA;
+          } else {
+            throw fetchErr;
+          }
+        }
+        const latest = data.latest;
+        if (!latest || !latest.taiex) throw new Error("data.json 尚無有效資料");
+
+        document.getElementById("data-date").textContent = `資料日期：${latest.date}`;
+        document.getElementById("updated-at").textContent = `更新時間：${data.updated_at || "--"}`;
+
+        // 1. 加權指數
+        const t = latest.taiex;
+        document.getElementById("taiex-date").textContent = t.date;
+        const closeEl = document.getElementById("taiex-close");
+        closeEl.textContent = fmtNum(t.close, 2);
+        closeEl.className = `big-number ${trendClass(t.change)}`;
+
+        const chgEl = document.getElementById("taiex-change");
+        const arrow = t.change > 0 ? "▲" : t.change < 0 ? "▼" : "—";
+        chgEl.textContent = `${arrow} ${fmtSigned(t.change, 2)} (${fmtSigned(t.change_pct, 2)}%)`;
+        chgEl.className = `pill ${trendClass(t.change)}`;
+
+        // 2. 三大法人
+        const inst = latest.institutional;
+        document.getElementById("inst-date").textContent = inst.date;
+        const totalEl = document.getElementById("inst-total");
+        totalEl.innerHTML = `${fmtSigned(inst.total, 2)}<span class="unit">億</span>`;
+        totalEl.className = `big-number ${trendClass(inst.total)}`;
+
+        const setRowVal = (id, val) => {
+          const el = document.getElementById(id);
+          el.textContent = `${fmtSigned(val, 2)} 億`;
+          el.className = `row-val ${trendClass(val)}`;
+        };
+        setRowVal("inst-foreign", inst.foreign);
+        setRowVal("inst-trust", inst.trust);
+        setRowVal("inst-dealer", inst.dealer);
+
+        // 3. 外資台指期
+        const f = latest.futures;
+        document.getElementById("fut-date").textContent = f.date;
+        const oiNetEl = document.getElementById("fut-oi-net");
+        oiNetEl.innerHTML = `${fmtSignedInt(f.oi_net)}<span class="unit">口</span>`;
+        oiNetEl.className = `big-number ${trendClass(f.oi_net)}`;
+
+        const oiChgEl = document.getElementById("fut-oi-change");
+        oiChgEl.textContent = `單日增減 ${fmtSignedInt(f.oi_net_change)} 口`;
+        oiChgEl.className = `pill ${trendClass(f.oi_net_change)}`;
+
+        document.getElementById("fut-oi-long").textContent = `${fmtInt(f.oi_long)} 口`;
+        document.getElementById("fut-oi-short").textContent = `${fmtInt(f.oi_short)} 口`;
+        document.getElementById("fut-hint").textContent = describeFuturesChange(f.oi_net, f.oi_net_change);
+
+        // 4. 歷史表格
+        const tbody = document.getElementById("history-body");
+        const rows = (data.history || []).map((item) => {
+          const ti = item.taiex;
+          const ins = item.institutional;
+          const fu = item.futures;
+          return `
+            <tr>
+              <td>${item.date}</td>
+              <td>${fmtNum(ti.close, 2)}</td>
+              <td class="${trendClass(ti.change)}">${fmtSigned(ti.change, 2)} (${fmtSigned(ti.change_pct, 2)}%)</td>
+              <td class="${trendClass(ins.foreign)}">${fmtSigned(ins.foreign, 2)}</td>
+              <td class="${trendClass(ins.total)}">${fmtSigned(ins.total, 2)}</td>
+              <td class="${trendClass(fu.oi_net)}">${fmtSignedInt(fu.oi_net)}</td>
+              <td class="${trendClass(fu.oi_net_change)}">${fmtSignedInt(fu.oi_net_change)}</td>
+            </tr>
+          `;
+        });
+        tbody.innerHTML = rows.join("") || `<tr><td colspan="7" style="text-align:center;">暫無歷史資料</td></tr>`;
+      } catch (err) {
+        const box = document.getElementById("error-box");
+        box.style.display = "block";
+        box.textContent = `資料載入失敗：${err.message}`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
