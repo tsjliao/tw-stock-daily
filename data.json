@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:39:41 (UTC+8)",
+  "updated_at": "2026-12-09 18:18:59 (UTC+8)",
   "latest": {
     "date": "2026-12-09",
     "taiex": {
@@ -9,32 +9,32 @@
       "change_pct": 0.88
     },
     "otc": {
-      "date": "2026-12-08",
-      "change": 4.26,
-      "change_pct": 1.42,
-      "close": 304.39
+      "date": "2026-12-09",
+      "close": 302.13,
+      "change": -2.26,
+      "change_pct": -0.74
     },
     "night_futures": {
       "tx": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38658,
-        "change": 34,
-        "change_pct": 0.09
+        "close": 38567,
+        "change": -57,
+        "change_pct": -0.15
       },
       "mtx": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38657,
-        "change": 33,
-        "change_pct": 0.09
+        "close": 38571,
+        "change": -53,
+        "change_pct": -0.14
       },
       "tmf": {
         "date": "2026-12-09",
         "session_range": "12/09 15:00~12/10 05:00",
-        "close": 38657,
-        "change": 33,
-        "change_pct": 0.09
+        "close": 38573,
+        "change": -51,
+        "change_pct": -0.13
       }
     },
     "institutional": {
@@ -98,9 +98,9 @@
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-09",
-        "close": 33.012,
-        "change": 0.047,
-        "change_pct": 0.14
+        "close": 33.017,
+        "change": 0.052,
+        "change_pct": 0.16
       },
       "tsm": {
         "symbol": "TSM",
@@ -149,32 +149,32 @@
         "change_pct": 0.88
       },
       "otc": {
-        "date": "2026-12-08",
-        "change": 4.26,
-        "change_pct": 1.42,
-        "close": 304.39
+        "date": "2026-12-09",
+        "close": 302.13,
+        "change": -2.26,
+        "change_pct": -0.74
       },
       "night_futures": {
         "tx": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38658,
-          "change": 34,
-          "change_pct": 0.09
+          "close": 38567,
+          "change": -57,
+          "change_pct": -0.15
         },
         "mtx": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38657,
-          "change": 33,
-          "change_pct": 0.09
+          "close": 38571,
+          "change": -53,
+          "change_pct": -0.14
         },
         "tmf": {
           "date": "2026-12-09",
           "session_range": "12/09 15:00~12/10 05:00",
-          "close": 38657,
-          "change": 33,
-          "change_pct": 0.09
+          "close": 38573,
+          "change": -51,
+          "change_pct": -0.13
         }
       },
       "institutional": {
@@ -238,9 +238,9 @@
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-09",
-          "close": 33.012,
-          "change": 0.047,
-          "change_pct": 0.14
+          "close": 33.017,
+          "change": 0.052,
+          "change_pct": 0.16
         },
         "tsm": {
           "symbol": "TSM",
