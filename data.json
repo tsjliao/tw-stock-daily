@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:33:15 (UTC+8)",
+  "updated_at": "2026-12-10 09:48:15 (UTC+8)",
   "latest": {
     "date": "2026-12-09",
     "taiex": {
@@ -97,17 +97,17 @@
       },
       "usdtwd": {
         "symbol": "TWD=X",
-        "date": "2026-12-09",
-        "close": 32.998,
-        "change": 0.033,
-        "change_pct": 0.1
+        "date": "2026-12-10",
+        "close": 33.021,
+        "change": 0.06,
+        "change_pct": 0.18
       },
       "tsm": {
         "symbol": "TSM",
-        "date": "2026-12-09",
-        "close": 341.43,
-        "change": 3.79,
-        "change_pct": 1.12
+        "date": "2026-12-08",
+        "close": 337.64,
+        "change": -3.16,
+        "change_pct": -0.93
       },
       "sp500": {
         "symbol": "^GSPC",
@@ -132,10 +132,10 @@
       },
       "asx": {
         "symbol": "ASX",
-        "date": "2026-12-09",
-        "close": 32.98,
-        "change": 0.91,
-        "change_pct": 2.84
+        "date": "2026-12-08",
+        "close": 32.07,
+        "change": -0.09,
+        "change_pct": -0.28
       }
     }
   },
@@ -237,17 +237,17 @@
         },
         "usdtwd": {
           "symbol": "TWD=X",
-          "date": "2026-12-09",
-          "close": 32.998,
-          "change": 0.033,
-          "change_pct": 0.1
+          "date": "2026-12-10",
+          "close": 33.021,
+          "change": 0.06,
+          "change_pct": 0.18
         },
         "tsm": {
           "symbol": "TSM",
-          "date": "2026-12-09",
-          "close": 341.43,
-          "change": 3.79,
-          "change_pct": 1.12
+          "date": "2026-12-08",
+          "close": 337.64,
+          "change": -3.16,
+          "change_pct": -0.93
         },
         "sp500": {
           "symbol": "^GSPC",
@@ -272,10 +272,10 @@
         },
         "asx": {
           "symbol": "ASX",
-          "date": "2026-12-09",
-          "close": 32.98,
-          "change": 0.91,
-          "change_pct": 2.84
+          "date": "2026-12-08",
+          "close": 32.07,
+          "change": -0.09,
+          "change_pct": -0.28
         }
       }
     },
