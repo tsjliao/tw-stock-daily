@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-16 09:21:16 (UTC+8)",
+  "updated_at": "2026-12-16 16:32:38 (UTC+8)",
   "latest": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "taiex": {
-      "date": "2026-12-15",
-      "close": 36102.06,
-      "change": -926.11,
-      "change_pct": 2.5
+      "date": "2026-12-16",
+      "close": 36866.52,
+      "change": 764.46,
+      "change_pct": 2.12
     },
     "otc": {
-      "date": "2026-12-09",
-      "close": 302.13,
-      "change": -2.26,
-      "change_pct": -0.74
+      "date": "2026-12-16",
+      "close": 290.92,
+      "change": 10.15,
+      "change_pct": 3.62
     },
     "night_futures": {
       "tx": {
-        "date": "2026-12-15",
-        "session_range": "12/15 15:00~12/16 05:00",
-        "close": 35788,
-        "change": -196,
-        "change_pct": -0.54
+        "date": "2026-12-16",
+        "session_range": "12/16 15:00~12/17 05:00",
+        "close": 36982,
+        "change": 68,
+        "change_pct": 0.18
       },
       "mtx": {
-        "date": "2026-12-15",
-        "session_range": "12/15 15:00~12/16 05:00",
-        "close": 35851,
-        "change": -133,
-        "change_pct": -0.37
+        "date": "2026-12-16",
+        "session_range": "12/16 15:00~12/17 05:00",
+        "close": 36887,
+        "change": 112,
+        "change_pct": 0.3
       },
       "tmf": {
-        "date": "2026-12-15",
-        "session_range": "12/15 15:00~12/16 05:00",
-        "close": 35821,
-        "change": -163,
-        "change_pct": -0.45
+        "date": "2026-12-16",
+        "session_range": "12/16 15:00~12/17 05:00",
+        "close": 36983,
+        "change": 69,
+        "change_pct": 0.19
       }
     },
     "institutional": {
-      "date": "2026-12-15",
-      "foreign": -89.77,
-      "trust": -198.7,
-      "dealer": 5.33,
-      "total": -283.14
+      "date": "2026-12-16",
+      "foreign": 0.56,
+      "trust": 9.25,
+      "dealer": 33.75,
+      "total": 43.55
     },
     "margin": {
       "date": "2026-12-15",
@@ -83,24 +83,24 @@
     "global": {
       "nasdaq": {
         "symbol": "^IXIC",
-        "date": "2026-12-15",
-        "close": 23106.43,
-        "change": -202.32,
-        "change_pct": -0.87
+        "date": "2026-12-14",
+        "close": 23308.75,
+        "change": -279.21,
+        "change_pct": -1.18
       },
       "dji": {
         "symbol": "^DJI",
-        "date": "2026-12-15",
-        "close": 47713.51,
-        "change": -786.04,
-        "change_pct": -1.62
+        "date": "2026-12-14",
+        "close": 48499.55,
+        "change": -494.33,
+        "change_pct": -1.01
       },
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-16",
-        "close": 33.096,
-        "change": 0.041,
-        "change_pct": 0.12
+        "close": 33.073,
+        "change": 0.018,
+        "change_pct": 0.05
       },
       "tsm": {
         "symbol": "TSM",
@@ -111,24 +111,24 @@
       },
       "sp500": {
         "symbol": "^GSPC",
-        "date": "2026-12-15",
-        "close": 6893.46,
-        "change": -91.12,
-        "change_pct": -1.3
+        "date": "2026-12-14",
+        "close": 6984.58,
+        "change": -81.59,
+        "change_pct": -1.15
       },
       "sox": {
         "symbol": "^SOX",
-        "date": "2026-12-15",
-        "close": 8840.19,
-        "change": -45.89,
-        "change_pct": -0.52
+        "date": "2026-12-14",
+        "close": 8886.08,
+        "change": -281.76,
+        "change_pct": -3.07
       },
       "hnhpf": {
         "symbol": "HNHPF",
-        "date": "2026-12-15",
-        "close": 12.25,
-        "change": -0.35,
-        "change_pct": -2.78
+        "date": "2026-12-14",
+        "close": 12.6,
+        "change": -0.21,
+        "change_pct": -1.64
       },
       "asx": {
         "symbol": "ASX",
@@ -140,6 +140,145 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-16",
+      "taiex": {
+        "date": "2026-12-16",
+        "close": 36866.52,
+        "change": 764.46,
+        "change_pct": 2.12
+      },
+      "otc": {
+        "date": "2026-12-16",
+        "close": 290.92,
+        "change": 10.15,
+        "change_pct": 3.62
+      },
+      "night_futures": {
+        "tx": {
+          "date": "2026-12-16",
+          "session_range": "12/16 15:00~12/17 05:00",
+          "close": 36982,
+          "change": 68,
+          "change_pct": 0.18
+        },
+        "mtx": {
+          "date": "2026-12-16",
+          "session_range": "12/16 15:00~12/17 05:00",
+          "close": 36887,
+          "change": 112,
+          "change_pct": 0.3
+        },
+        "tmf": {
+          "date": "2026-12-16",
+          "session_range": "12/16 15:00~12/17 05:00",
+          "close": 36983,
+          "change": 69,
+          "change_pct": 0.19
+        }
+      },
+      "institutional": {
+        "date": "2026-12-16",
+        "foreign": 0.56,
+        "trust": 9.25,
+        "dealer": 33.75,
+        "total": 43.55
+      },
+      "margin": {
+        "date": "2026-12-15",
+        "margin_balance": 4180.46,
+        "margin_change": -16.08,
+        "short_balance": 203620,
+        "short_change": -11748
+      },
+      "futures": {
+        "date": "2026-12-15",
+        "trading_net": -1467,
+        "oi_long": 13557,
+        "oi_short": 106986,
+        "oi_net": -93429,
+        "oi_net_change": 3656,
+        "oi_change_source": "vs_prev_day"
+      },
+      "futures_extra": {
+        "mtx": {
+          "date": "2026-12-15",
+          "trading_net": -2148,
+          "oi_long": 6330,
+          "oi_short": 5556,
+          "oi_net": 774,
+          "oi_net_change": -2904,
+          "oi_change_source": "vs_prev_day"
+        },
+        "tmf": {
+          "date": "2026-12-15",
+          "trading_net": -3895,
+          "oi_long": 14871,
+          "oi_short": 7004,
+          "oi_net": 7867,
+          "oi_net_change": -5128,
+          "oi_change_source": "vs_prev_day"
+        }
+      },
+      "global": {
+        "nasdaq": {
+          "symbol": "^IXIC",
+          "date": "2026-12-14",
+          "close": 23308.75,
+          "change": -279.21,
+          "change_pct": -1.18
+        },
+        "dji": {
+          "symbol": "^DJI",
+          "date": "2026-12-14",
+          "close": 48499.55,
+          "change": -494.33,
+          "change_pct": -1.01
+        },
+        "usdtwd": {
+          "symbol": "TWD=X",
+          "date": "2026-12-16",
+          "close": 33.073,
+          "change": 0.018,
+          "change_pct": 0.05
+        },
+        "tsm": {
+          "symbol": "TSM",
+          "date": "2026-12-14",
+          "close": 323.2,
+          "change": -7.77,
+          "change_pct": -2.35
+        },
+        "sp500": {
+          "symbol": "^GSPC",
+          "date": "2026-12-14",
+          "close": 6984.58,
+          "change": -81.59,
+          "change_pct": -1.15
+        },
+        "sox": {
+          "symbol": "^SOX",
+          "date": "2026-12-14",
+          "close": 8886.08,
+          "change": -281.76,
+          "change_pct": -3.07
+        },
+        "hnhpf": {
+          "symbol": "HNHPF",
+          "date": "2026-12-14",
+          "close": 12.6,
+          "change": -0.21,
+          "change_pct": -1.64
+        },
+        "asx": {
+          "symbol": "ASX",
+          "date": "2026-12-14",
+          "close": 30.02,
+          "change": -1.18,
+          "change_pct": -3.78
+        }
+      }
+    },
     {
       "date": "2026-12-15",
       "taiex": {
