@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:42:40 (UTC+8)",
+  "updated_at": "2026-12-21 17:30:42 (UTC+8)",
   "latest": {
     "date": "2026-12-21",
     "taiex": {
@@ -18,23 +18,23 @@
       "tx": {
         "date": "2026-12-21",
         "session_range": "12/21 15:00~12/22 05:00",
-        "close": 39879,
-        "change": -13,
-        "change_pct": -0.03
+        "close": 39931,
+        "change": 39,
+        "change_pct": 0.1
       },
       "mtx": {
         "date": "2026-12-21",
         "session_range": "12/21 15:00~12/22 05:00",
-        "close": 39560,
-        "change": -90,
-        "change_pct": -0.23
+        "close": 39669,
+        "change": 19,
+        "change_pct": 0.05
       },
       "tmf": {
         "date": "2026-12-21",
         "session_range": "12/21 15:00~12/22 05:00",
-        "close": 39880,
-        "change": -12,
-        "change_pct": -0.03
+        "close": 39932,
+        "change": 40,
+        "change_pct": 0.1
       }
     },
     "institutional": {
@@ -98,9 +98,9 @@
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-21",
-        "close": 33.044,
-        "change": -0.055,
-        "change_pct": -0.17
+        "close": 33.065,
+        "change": -0.034,
+        "change_pct": -0.1
       },
       "tsm": {
         "symbol": "TSM",
@@ -158,23 +158,23 @@
         "tx": {
           "date": "2026-12-21",
           "session_range": "12/21 15:00~12/22 05:00",
-          "close": 39879,
-          "change": -13,
-          "change_pct": -0.03
+          "close": 39931,
+          "change": 39,
+          "change_pct": 0.1
         },
         "mtx": {
           "date": "2026-12-21",
           "session_range": "12/21 15:00~12/22 05:00",
-          "close": 39560,
-          "change": -90,
-          "change_pct": -0.23
+          "close": 39669,
+          "change": 19,
+          "change_pct": 0.05
         },
         "tmf": {
           "date": "2026-12-21",
           "session_range": "12/21 15:00~12/22 05:00",
-          "close": 39880,
-          "change": -12,
-          "change_pct": -0.03
+          "close": 39932,
+          "change": 40,
+          "change_pct": 0.1
         }
       },
       "institutional": {
@@ -238,9 +238,9 @@
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-21",
-          "close": 33.044,
-          "change": -0.055,
-          "change_pct": -0.17
+          "close": 33.065,
+          "change": -0.034,
+          "change_pct": -0.1
         },
         "tsm": {
           "symbol": "TSM",
