@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 05:59:11 (UTC+8)",
+  "updated_at": "2026-12-23 09:09:11 (UTC+8)",
   "latest": {
     "date": "2026-12-22",
     "taiex": {
@@ -52,31 +52,31 @@
       "short_change": 17033
     },
     "futures": {
-      "date": "2026-12-21",
-      "trading_net": -2619,
-      "oi_long": 3546,
-      "oi_short": 111034,
-      "oi_net": -107488,
-      "oi_net_change": -2857,
+      "date": "2026-12-22",
+      "trading_net": 2373,
+      "oi_long": 3849,
+      "oi_short": 109015,
+      "oi_net": -105166,
+      "oi_net_change": 2322,
       "oi_change_source": "vs_prev_day"
     },
     "futures_extra": {
       "mtx": {
-        "date": "2026-12-21",
-        "trading_net": -183,
-        "oi_long": 4734,
-        "oi_short": 2924,
-        "oi_net": 1810,
-        "oi_net_change": 874,
+        "date": "2026-12-22",
+        "trading_net": 220,
+        "oi_long": 4137,
+        "oi_short": 2640,
+        "oi_net": 1497,
+        "oi_net_change": -313,
         "oi_change_source": "vs_prev_day"
       },
       "tmf": {
-        "date": "2026-12-21",
-        "trading_net": 9153,
-        "oi_long": 12608,
-        "oi_short": 410,
-        "oi_net": 12198,
-        "oi_net_change": 8628,
+        "date": "2026-12-22",
+        "trading_net": -10432,
+        "oi_long": 5879,
+        "oi_short": 428,
+        "oi_net": 5451,
+        "oi_net_change": -6747,
         "oi_change_source": "vs_prev_day"
       }
     },
@@ -90,24 +90,24 @@
       },
       "dji": {
         "symbol": "^DJI",
-        "date": "2026-12-22",
-        "close": 49781.23,
-        "change": -18.6,
-        "change_pct": -0.04
+        "date": "2026-12-21",
+        "close": 49799.83,
+        "change": 225.2,
+        "change_pct": 0.45
       },
       "usdtwd": {
         "symbol": "TWD=X",
-        "date": "2026-12-22",
-        "close": 33.09,
-        "change": -0.014,
-        "change_pct": -0.04
+        "date": "2026-12-23",
+        "close": 33.064,
+        "change": 0.048,
+        "change_pct": 0.15
       },
       "tsm": {
         "symbol": "TSM",
-        "date": "2026-12-22",
-        "close": 347.09,
-        "change": -10.95,
-        "change_pct": -3.06
+        "date": "2026-12-21",
+        "close": 358.04,
+        "change": 2.98,
+        "change_pct": 0.84
       },
       "sp500": {
         "symbol": "^GSPC",
@@ -132,10 +132,10 @@
       },
       "asx": {
         "symbol": "ASX",
-        "date": "2026-12-22",
-        "close": 31.48,
-        "change": -1.51,
-        "change_pct": -4.58
+        "date": "2026-12-21",
+        "close": 32.99,
+        "change": -0.47,
+        "change_pct": -1.4
       }
     }
   },
@@ -192,31 +192,31 @@
         "short_change": 17033
       },
       "futures": {
-        "date": "2026-12-21",
-        "trading_net": -2619,
-        "oi_long": 3546,
-        "oi_short": 111034,
-        "oi_net": -107488,
-        "oi_net_change": -2857,
+        "date": "2026-12-22",
+        "trading_net": 2373,
+        "oi_long": 3849,
+        "oi_short": 109015,
+        "oi_net": -105166,
+        "oi_net_change": 2322,
         "oi_change_source": "vs_prev_day"
       },
       "futures_extra": {
         "mtx": {
-          "date": "2026-12-21",
-          "trading_net": -183,
-          "oi_long": 4734,
-          "oi_short": 2924,
-          "oi_net": 1810,
-          "oi_net_change": 874,
+          "date": "2026-12-22",
+          "trading_net": 220,
+          "oi_long": 4137,
+          "oi_short": 2640,
+          "oi_net": 1497,
+          "oi_net_change": -313,
           "oi_change_source": "vs_prev_day"
         },
         "tmf": {
-          "date": "2026-12-21",
-          "trading_net": 9153,
-          "oi_long": 12608,
-          "oi_short": 410,
-          "oi_net": 12198,
-          "oi_net_change": 8628,
+          "date": "2026-12-22",
+          "trading_net": -10432,
+          "oi_long": 5879,
+          "oi_short": 428,
+          "oi_net": 5451,
+          "oi_net_change": -6747,
           "oi_change_source": "vs_prev_day"
         }
       },
@@ -230,24 +230,24 @@
         },
         "dji": {
           "symbol": "^DJI",
-          "date": "2026-12-22",
-          "close": 49781.23,
-          "change": -18.6,
-          "change_pct": -0.04
+          "date": "2026-12-21",
+          "close": 49799.83,
+          "change": 225.2,
+          "change_pct": 0.45
         },
         "usdtwd": {
           "symbol": "TWD=X",
-          "date": "2026-12-22",
-          "close": 33.09,
-          "change": -0.014,
-          "change_pct": -0.04
+          "date": "2026-12-23",
+          "close": 33.064,
+          "change": 0.048,
+          "change_pct": 0.15
         },
         "tsm": {
           "symbol": "TSM",
-          "date": "2026-12-22",
-          "close": 347.09,
-          "change": -10.95,
-          "change_pct": -3.06
+          "date": "2026-12-21",
+          "close": 358.04,
+          "change": 2.98,
+          "change_pct": 0.84
         },
         "sp500": {
           "symbol": "^GSPC",
@@ -272,10 +272,10 @@
         },
         "asx": {
           "symbol": "ASX",
-          "date": "2026-12-22",
-          "close": 31.48,
-          "change": -1.51,
-          "change_pct": -4.58
+          "date": "2026-12-21",
+          "close": 32.99,
+          "change": -0.47,
+          "change_pct": -1.4
         }
       }
     },
