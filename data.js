@@ -1,5 +1,5 @@
 window.TW_STOCK_DATA = {
-  "updated_at": "2026-12-25 16:32:02 (UTC+8)",
+  "updated_at": "2026-12-25 17:13:06 (UTC+8)",
   "latest": {
     "date": "2026-12-24",
     "taiex": {
