@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:07:52 (UTC+8)",
+  "updated_at": "2026-12-25 16:32:02 (UTC+8)",
   "latest": {
     "date": "2026-12-24",
     "taiex": {
@@ -98,16 +98,16 @@
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-25",
-        "close": 32.987,
-        "change": -0.067,
-        "change_pct": -0.2
+        "close": 32.986,
+        "change": -0.068,
+        "change_pct": -0.21
       },
       "tsm": {
         "symbol": "TSM",
-        "date": "2026-12-23",
-        "close": 349.85,
-        "change": 2.76,
-        "change_pct": 0.8
+        "date": "2026-12-24",
+        "close": 348.11,
+        "change": -1.74,
+        "change_pct": -0.5
       },
       "sp500": {
         "symbol": "^GSPC",
@@ -126,16 +126,16 @@
       "hnhpf": {
         "symbol": "HNHPF",
         "date": "2026-12-24",
-        "close": 13.45,
-        "change": 0.21,
-        "change_pct": 1.59
+        "close": 13.44,
+        "change": 0.2,
+        "change_pct": 1.51
       },
       "asx": {
         "symbol": "ASX",
-        "date": "2026-12-23",
-        "close": 31.45,
-        "change": -0.03,
-        "change_pct": -0.1
+        "date": "2026-12-24",
+        "close": 30.89,
+        "change": -0.56,
+        "change_pct": -1.78
       }
     }
   },
@@ -238,16 +238,16 @@
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-25",
-          "close": 32.987,
-          "change": -0.067,
-          "change_pct": -0.2
+          "close": 32.986,
+          "change": -0.068,
+          "change_pct": -0.21
         },
         "tsm": {
           "symbol": "TSM",
-          "date": "2026-12-23",
-          "close": 349.85,
-          "change": 2.76,
-          "change_pct": 0.8
+          "date": "2026-12-24",
+          "close": 348.11,
+          "change": -1.74,
+          "change_pct": -0.5
         },
         "sp500": {
           "symbol": "^GSPC",
@@ -266,16 +266,16 @@
         "hnhpf": {
           "symbol": "HNHPF",
           "date": "2026-12-24",
-          "close": 13.45,
-          "change": 0.21,
-          "change_pct": 1.59
+          "close": 13.44,
+          "change": 0.2,
+          "change_pct": 1.51
         },
         "asx": {
           "symbol": "ASX",
-          "date": "2026-12-23",
-          "close": 31.45,
-          "change": -0.03,
-          "change_pct": -0.1
+          "date": "2026-12-24",
+          "close": 30.89,
+          "change": -0.56,
+          "change_pct": -1.78
         }
       }
     },
