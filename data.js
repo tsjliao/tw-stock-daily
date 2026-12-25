@@ -1,5 +1,5 @@
 window.TW_STOCK_DATA = {
-  "updated_at": "2026-12-25 17:13:06 (UTC+8)",
+  "updated_at": "2026-12-25 18:31:55 (UTC+8)",
   "latest": {
     "date": "2026-12-24",
     "taiex": {
@@ -98,8 +98,8 @@ window.TW_STOCK_DATA = {
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-25",
-        "close": 32.986,
-        "change": -0.068,
+        "close": 32.983,
+        "change": -0.071,
         "change_pct": -0.21
       },
       "tsm": {
@@ -238,8 +238,8 @@ window.TW_STOCK_DATA = {
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-25",
-          "close": 32.986,
-          "change": -0.068,
+          "close": 32.983,
+          "change": -0.071,
           "change_pct": -0.21
         },
         "tsm": {
