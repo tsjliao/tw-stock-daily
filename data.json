@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 05:58:46 (UTC+8)",
+  "updated_at": "2026-12-25 09:07:52 (UTC+8)",
   "latest": {
     "date": "2026-12-24",
     "taiex": {
@@ -52,31 +52,31 @@
       "short_change": 15675
     },
     "futures": {
-      "date": "2026-12-23",
-      "trading_net": 6938,
-      "oi_long": 6379,
-      "oi_short": 104982,
-      "oi_net": -98603,
-      "oi_net_change": 6563,
+      "date": "2026-12-24",
+      "trading_net": -1467,
+      "oi_long": 6071,
+      "oi_short": 105555,
+      "oi_net": -99484,
+      "oi_net_change": -881,
       "oi_change_source": "vs_prev_day"
     },
     "futures_extra": {
       "mtx": {
-        "date": "2026-12-23",
-        "trading_net": -165,
-        "oi_long": 4458,
-        "oi_short": 2355,
-        "oi_net": 2103,
-        "oi_net_change": 606,
+        "date": "2026-12-24",
+        "trading_net": 1239,
+        "oi_long": 3641,
+        "oi_short": 2254,
+        "oi_net": 1387,
+        "oi_net_change": -716,
         "oi_change_source": "vs_prev_day"
       },
       "tmf": {
-        "date": "2026-12-23",
-        "trading_net": -3678,
-        "oi_long": 6874,
-        "oi_short": 331,
-        "oi_net": 6543,
-        "oi_net_change": 1092,
+        "date": "2026-12-24",
+        "trading_net": 9852,
+        "oi_long": 15226,
+        "oi_short": 776,
+        "oi_net": 14450,
+        "oi_net_change": 7907,
         "oi_change_source": "vs_prev_day"
       }
     },
@@ -97,17 +97,17 @@
       },
       "usdtwd": {
         "symbol": "TWD=X",
-        "date": "2026-12-24",
-        "close": 32.994,
-        "change": -0.084,
-        "change_pct": -0.25
+        "date": "2026-12-25",
+        "close": 32.987,
+        "change": -0.067,
+        "change_pct": -0.2
       },
       "tsm": {
         "symbol": "TSM",
-        "date": "2026-12-24",
-        "close": 348.11,
-        "change": -1.74,
-        "change_pct": -0.5
+        "date": "2026-12-23",
+        "close": 349.85,
+        "change": 2.76,
+        "change_pct": 0.8
       },
       "sp500": {
         "symbol": "^GSPC",
@@ -132,10 +132,10 @@
       },
       "asx": {
         "symbol": "ASX",
-        "date": "2026-12-24",
-        "close": 30.89,
-        "change": -0.56,
-        "change_pct": -1.78
+        "date": "2026-12-23",
+        "close": 31.45,
+        "change": -0.03,
+        "change_pct": -0.1
       }
     }
   },
@@ -192,31 +192,31 @@
         "short_change": 15675
       },
       "futures": {
-        "date": "2026-12-23",
-        "trading_net": 6938,
-        "oi_long": 6379,
-        "oi_short": 104982,
-        "oi_net": -98603,
-        "oi_net_change": 6563,
+        "date": "2026-12-24",
+        "trading_net": -1467,
+        "oi_long": 6071,
+        "oi_short": 105555,
+        "oi_net": -99484,
+        "oi_net_change": -881,
         "oi_change_source": "vs_prev_day"
       },
       "futures_extra": {
         "mtx": {
-          "date": "2026-12-23",
-          "trading_net": -165,
-          "oi_long": 4458,
-          "oi_short": 2355,
-          "oi_net": 2103,
-          "oi_net_change": 606,
+          "date": "2026-12-24",
+          "trading_net": 1239,
+          "oi_long": 3641,
+          "oi_short": 2254,
+          "oi_net": 1387,
+          "oi_net_change": -716,
           "oi_change_source": "vs_prev_day"
         },
         "tmf": {
-          "date": "2026-12-23",
-          "trading_net": -3678,
-          "oi_long": 6874,
-          "oi_short": 331,
-          "oi_net": 6543,
-          "oi_net_change": 1092,
+          "date": "2026-12-24",
+          "trading_net": 9852,
+          "oi_long": 15226,
+          "oi_short": 776,
+          "oi_net": 14450,
+          "oi_net_change": 7907,
           "oi_change_source": "vs_prev_day"
         }
       },
@@ -237,17 +237,17 @@
         },
         "usdtwd": {
           "symbol": "TWD=X",
-          "date": "2026-12-24",
-          "close": 32.994,
-          "change": -0.084,
-          "change_pct": -0.25
+          "date": "2026-12-25",
+          "close": 32.987,
+          "change": -0.067,
+          "change_pct": -0.2
         },
         "tsm": {
           "symbol": "TSM",
-          "date": "2026-12-24",
-          "close": 348.11,
-          "change": -1.74,
-          "change_pct": -0.5
+          "date": "2026-12-23",
+          "close": 349.85,
+          "change": 2.76,
+          "change_pct": 0.8
         },
         "sp500": {
           "symbol": "^GSPC",
@@ -272,10 +272,10 @@
         },
         "asx": {
           "symbol": "ASX",
-          "date": "2026-12-24",
-          "close": 30.89,
-          "change": -0.56,
-          "change_pct": -1.78
+          "date": "2026-12-23",
+          "close": 31.45,
+          "change": -0.03,
+          "change_pct": -0.1
         }
       }
     },
