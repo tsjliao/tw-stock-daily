@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:56:17 (UTC+8)",
+  "updated_at": "2026-12-26 09:05:01 (UTC+8)",
   "latest": {
     "date": "2026-12-24",
     "taiex": {
@@ -97,10 +97,10 @@
       },
       "usdtwd": {
         "symbol": "TWD=X",
-        "date": "2026-12-25",
-        "close": 32.983,
-        "change": -0.071,
-        "change_pct": -0.21
+        "date": "2026-12-24",
+        "close": 33.054,
+        "change": -0.024,
+        "change_pct": -0.07
       },
       "tsm": {
         "symbol": "TSM",
@@ -237,10 +237,10 @@
         },
         "usdtwd": {
           "symbol": "TWD=X",
-          "date": "2026-12-25",
-          "close": 32.983,
-          "change": -0.071,
-          "change_pct": -0.21
+          "date": "2026-12-24",
+          "close": 33.054,
+          "change": -0.024,
+          "change_pct": -0.07
         },
         "tsm": {
           "symbol": "TSM",
