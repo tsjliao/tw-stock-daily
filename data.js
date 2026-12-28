@@ -1,5 +1,5 @@
 window.TW_STOCK_DATA = {
-  "updated_at": "2026-12-28 16:48:45 (UTC+8)",
+  "updated_at": "2026-12-28 17:34:15 (UTC+8)",
   "latest": {
     "date": "2026-12-28",
     "taiex": {
@@ -18,9 +18,9 @@ window.TW_STOCK_DATA = {
       "tx": {
         "date": "2026-12-28",
         "session_range": "12/28 15:00~12/29 05:00",
-        "close": 37812,
-        "change": -171,
-        "change_pct": -0.45
+        "close": 37772,
+        "change": -211,
+        "change_pct": -0.56
       },
       "mtx": {
         "date": "2026-12-28",
@@ -32,9 +32,9 @@ window.TW_STOCK_DATA = {
       "tmf": {
         "date": "2026-12-28",
         "session_range": "12/28 15:00~12/29 05:00",
-        "close": 37813,
-        "change": -170,
-        "change_pct": -0.45
+        "close": 37774,
+        "change": -209,
+        "change_pct": -0.55
       }
     },
     "institutional": {
@@ -98,8 +98,8 @@ window.TW_STOCK_DATA = {
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-28",
-        "close": 33.045,
-        "change": -0.009,
+        "close": 33.044,
+        "change": -0.01,
         "change_pct": -0.03
       },
       "tsm": {
@@ -158,9 +158,9 @@ window.TW_STOCK_DATA = {
         "tx": {
           "date": "2026-12-28",
           "session_range": "12/28 15:00~12/29 05:00",
-          "close": 37812,
-          "change": -171,
-          "change_pct": -0.45
+          "close": 37772,
+          "change": -211,
+          "change_pct": -0.56
         },
         "mtx": {
           "date": "2026-12-28",
@@ -172,9 +172,9 @@ window.TW_STOCK_DATA = {
         "tmf": {
           "date": "2026-12-28",
           "session_range": "12/28 15:00~12/29 05:00",
-          "close": 37813,
-          "change": -170,
-          "change_pct": -0.45
+          "close": 37774,
+          "change": -209,
+          "change_pct": -0.55
         }
       },
       "institutional": {
@@ -238,8 +238,8 @@ window.TW_STOCK_DATA = {
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-28",
-          "close": 33.045,
-          "change": -0.009,
+          "close": 33.044,
+          "change": -0.01,
           "change_pct": -0.03
         },
         "tsm": {
