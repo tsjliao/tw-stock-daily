@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:15:10 (UTC+8)",
+  "updated_at": "2026-12-30 18:33:57 (UTC+8)",
   "latest": {
     "date": "2026-12-30",
     "taiex": {
@@ -18,9 +18,9 @@
       "tx": {
         "date": "2026-12-30",
         "session_range": "12/30 15:00~12/31 05:00",
-        "close": 39076,
-        "change": -114,
-        "change_pct": -0.29
+        "close": 39066,
+        "change": -124,
+        "change_pct": -0.32
       },
       "mtx": {
         "date": "2026-12-30",
@@ -32,9 +32,9 @@
       "tmf": {
         "date": "2026-12-30",
         "session_range": "12/30 15:00~12/31 05:00",
-        "close": 39079,
-        "change": -111,
-        "change_pct": -0.28
+        "close": 39065,
+        "change": -125,
+        "change_pct": -0.32
       }
     },
     "institutional": {
@@ -98,9 +98,9 @@
       "usdtwd": {
         "symbol": "TWD=X",
         "date": "2026-12-30",
-        "close": 33.074,
-        "change": 0.013,
-        "change_pct": 0.04
+        "close": 33.079,
+        "change": 0.018,
+        "change_pct": 0.05
       },
       "tsm": {
         "symbol": "TSM",
@@ -158,9 +158,9 @@
         "tx": {
           "date": "2026-12-30",
           "session_range": "12/30 15:00~12/31 05:00",
-          "close": 39076,
-          "change": -114,
-          "change_pct": -0.29
+          "close": 39066,
+          "change": -124,
+          "change_pct": -0.32
         },
         "mtx": {
           "date": "2026-12-30",
@@ -172,9 +172,9 @@
         "tmf": {
           "date": "2026-12-30",
           "session_range": "12/30 15:00~12/31 05:00",
-          "close": 39079,
-          "change": -111,
-          "change_pct": -0.28
+          "close": 39065,
+          "change": -125,
+          "change_pct": -0.32
         }
       },
       "institutional": {
@@ -238,9 +238,9 @@
         "usdtwd": {
           "symbol": "TWD=X",
           "date": "2026-12-30",
-          "close": 33.074,
-          "change": 0.013,
-          "change_pct": 0.04
+          "close": 33.079,
+          "change": 0.018,
+          "change_pct": 0.05
         },
         "tsm": {
           "symbol": "TSM",
